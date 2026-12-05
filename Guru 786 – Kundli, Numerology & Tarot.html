@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Guru 786 – Kundli, Numerology &amp; Tarot</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Yatra+One&family=Mukta:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--night:#12133A;--night2:#1C1E52;--saffron:#F2A23A;--ivory:#FBF4E4;
+--bg:#FBF4E4;--surface:#fff;--text:#1D1B33;--muted:#5B5873;--line:#E6D9BC;--accent:#8A2346;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0E0F2B;--surface:#1A1C48;--text:#F4ECD8;--muted:#B5B2CF;--line:#33366B;--accent:#F2A23A}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0E0F2B;--surface:#1A1C48;--text:#F4ECD8;--muted:#B5B2CF;--line:#33366B;--accent:#F2A23A}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:18px/1.6 Mukta,system-ui,sans-serif}
+h1,h2,h3{font-family:"Yatra One",Georgia,serif;font-weight:400;line-height:1.15;margin:0}
+a{color:inherit}:focus-visible{outline:3px solid var(--saffron);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;z-index:10;background:var(--night);color:var(--ivory);padding-top:env(safe-area-inset-top,0px);border-bottom:1px solid #F2A23A55;box-shadow:0 6px 24px #0006}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:66px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;font:25px/1.05 "Yatra One",serif}.brand small{display:block;font:400 12.5px Mukta,sans-serif;color:#B5B2CF;margin-top:3px}
+.brand svg{width:48px;height:48px;flex:none}
+nav{display:flex;gap:24px;font-size:16px}nav a{text-decoration:none;opacity:.85}nav a:hover{opacity:1;color:var(--saffron)}
+.btn{display:inline-block;background:var(--saffron);color:#25160A;font:700 17px Mukta,sans-serif;padding:12px 26px;border-radius:999px;text-decoration:none;border:0;cursor:pointer}
+.btn{box-shadow:0 4px 14px #F2A23A40;transition:transform .15s,background .15s}.btn:hover{background:#FFB95A;transform:translateY(-2px)}.btn.ghost{box-shadow:none}.btn.ghost:hover{background:#ffffff1f}.btn.ghost{background:none;color:inherit;border:2px solid currentColor;padding:10px 24px}
+.btn.sm{padding:8px 18px;font-size:15px}
+.hero{color:var(--ivory);padding:70px 0 84px;overflow:hidden;
+background:radial-gradient(circle at 78% 40%,#2B2D7A 0,transparent 55%),
+radial-gradient(1.5px 1.5px at 12% 20%,#fff9,transparent),radial-gradient(1.5px 1.5px at 33% 70%,#fff8,transparent),
+radial-gradient(1px 1px at 55% 15%,#fff9,transparent),radial-gradient(1.5px 1.5px at 90% 85%,#fff8,transparent),
+radial-gradient(1px 1px at 22% 88%,#fff7,transparent),radial-gradient(1px 1px at 68% 62%,#fff7,transparent),var(--night)}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(40px,6vw,68px)}
+.hero p{max-width:33em;color:#D8D4EE;margin:20px 0 28px;font-size:19px}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:30px}
+.chips span{border:1px solid #4A4C94;border-radius:999px;padding:4px 16px;font-size:15px;color:#C9C6E4}
+.wheel{width:100%;max-width:470px;justify-self:center;filter:drop-shadow(0 0 34px #F2A23A38)}
+.ring{transform-origin:200px 200px;animation:spin 140s linear infinite}
+.wheel .g{font-size:21px;fill:var(--saffron);text-anchor:middle;dominant-baseline:central}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.ring{animation:none}html{scroll-behavior:auto}}
+section{padding:78px 0}
+h2{font-size:clamp(30px,4vw,44px);margin-bottom:14px}h2::after{content:"";display:block;width:72px;height:3px;margin-top:14px;border-radius:2px;background:linear-gradient(90deg,var(--saffron),transparent)}
+::selection{background:var(--saffron);color:#25160A}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--saffron);box-shadow:0 0 0 3px #F2A23A44}
+.lead{color:var(--muted);max-width:36em;margin:0 0 34px}
+.dark{background:var(--night2);color:var(--ivory)}.dark .lead{color:#C9C6E4}
+/* calculator */
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.calc form{display:flex;gap:12px;flex-wrap:wrap;margin-top:6px}
+.calc input{flex:1;min-width:170px}
+.res{background:var(--night);border:1px solid #3B3E86;border-radius:22px 6px 22px 6px;padding:28px;min-height:190px}
+.res .n{font:64px/1 "Yatra One",serif;color:var(--saffron)}
+.res p{margin:10px 0 0;color:#D8D4EE}
+/* services */
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px}
+.tab{font:500 16px Mukta,sans-serif;padding:8px 20px;border-radius:999px;border:1.5px solid var(--line);background:var(--surface);color:var(--text);cursor:pointer}
+.tab[aria-selected="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+:root[data-theme="dark"] .tab[aria-selected="true"]{color:#25160A}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .tab[aria-selected="true"]{color:#25160A}}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.svc{background:var(--surface);border:1px solid var(--line);border-radius:6px 22px 6px 22px;padding:26px;display:flex;flex-direction:column;gap:6px}
+.svc:nth-child(even){border-radius:22px 6px 22px 6px}.svc{transition:transform .2s,border-color .2s,box-shadow .2s}.svc:hover{transform:translateY(-4px);border-color:var(--saffron);box-shadow:0 14px 30px #12133A26}
+.svc svg{width:52px;height:52px;padding:11px;border-radius:14px;background:color-mix(in srgb,var(--accent) 12%,transparent);stroke:var(--accent);fill:none;stroke-width:1.8;margin-bottom:8px}
+.svc h3{font-size:22px}.svc p{margin:0 0 10px;color:var(--muted);font-size:16.5px;flex:1}
+.svc a{font-weight:700;color:var(--accent);text-decoration:none;font-size:16px}.svc a:hover{text-decoration:underline}
+.svc .price{font:28px "Yatra One",serif;color:var(--accent);margin:0 0 8px}.svc a.pay{display:block;text-align:center;background:var(--saffron);color:#25160A;padding:10px 16px;border-radius:999px;margin-top:8px;box-shadow:0 4px 14px #F2A23A40}.svc a.pay:hover{background:#FFB95A;text-decoration:none}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);border-top:2px solid var(--saffron);counter-reset:s}
+.step{padding:26px 26px 0 0;counter-increment:s}
+.step::before{content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--saffron);color:#25160A;font:20px "Yatra One",serif;margin:-47px 0 14px}
+.step h3{font-size:22px;margin-bottom:6px}.step p{margin:0;color:#C9C6E4;font-size:16.5px}
+/* get */
+.get{display:grid;grid-template-columns:.8fr 1.2fr;gap:50px;align-items:center}
+.kchart{width:100%;max-width:360px;justify-self:center}
+.kchart .l{stroke:var(--accent);stroke-width:2;fill:none}
+.kchart text{font:700 17px Mukta,sans-serif;fill:var(--accent);text-anchor:middle}
+.get ul{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+.get li{padding-left:34px;position:relative}
+.get li::before{content:"";position:absolute;left:4px;top:8px;width:12px;height:12px;background:var(--saffron);transform:rotate(45deg)}
+.get b{display:block;font-weight:700}
+/* faq */
+details{border-bottom:1px solid var(--line);padding:16px 0;max-width:780px}
+summary{cursor:pointer;font:21px "Yatra One",serif;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";color:var(--accent);font:26px Mukta,sans-serif}
+details[open] summary::after{content:"−"}
+details p{margin:10px 0 0;color:var(--muted)}
+/* contact */
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+form.book{background:var(--surface);border:1px solid var(--line);border-radius:22px 6px 22px 6px;padding:28px;display:grid;gap:14px}
+label{display:grid;gap:4px;font-weight:500;font-size:16px}
+input,select,textarea{font:inherit;padding:11px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--text);width:100%}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}.note{color:var(--muted);font-size:15px;margin:0}
+select{appearance:none;-webkit-appearance:none;padding-right:34px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23C9811F' stroke-width='2'%3E%3Cpath d='M1 1l5 5 5-5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;cursor:pointer}
+.fld{display:grid;gap:4px;font-weight:500;font-size:16px}.dob{display:grid;grid-template-columns:.8fr 1.5fr 1fr;gap:8px}.tob{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}.calc .dob{flex:1 1 340px}
+.ac{position:relative;display:block}.ac ul{position:absolute;z-index:20;left:0;right:0;top:100%;margin:6px 0 0;padding:6px;list-style:none;background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:0 18px 40px #0005;max-height:300px;overflow:auto}
+.ac li{padding:10px 12px;border-radius:9px;cursor:pointer;display:flex;gap:11px;align-items:center;font-weight:400;color:var(--text)}.ac li b{font-weight:700;color:var(--accent)}
+.ac li[aria-selected="true"],.ac li:hover{background:color-mix(in srgb,var(--saffron) 28%,transparent)}.ac li svg{width:18px;height:18px;flex:none;stroke:var(--accent);fill:none;stroke-width:2}
+footer{background:var(--night);color:#B5B2CF;padding:34px 0;font-size:15px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+@media (max-width:860px){.hero .wrap,.calc,.get,.contact{grid-template-columns:1fr}.grid,.steps{grid-template-columns:1fr}
+.steps{border-top:0;border-left:2px solid var(--saffron);padding-left:22px}.step{padding:0 0 24px}.step::before{margin:0 0 10px -43px}
+nav{display:none}.row{grid-template-columns:1fr}.wheel{max-width:340px}section{padding:60px 0}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="logo" viewBox="0 0 100 100"><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2E3090"/><stop offset="1" stop-color="#0F1032"/></linearGradient>
+<circle cx="50" cy="50" r="47" fill="url(#lg)" stroke="#F2A23A" stroke-width="3"/>
+<circle cx="50" cy="50" r="42" fill="none" stroke="#F2A23A" stroke-width="2.4" stroke-dasharray="1.5 20.5" stroke-linecap="round" opacity=".8"/>
+<path d="M50 13L87 50L50 87L13 50Z" fill="none" stroke="#F2A23A" stroke-width="2"/>
+<path d="M32 32L68 68M68 32L32 68" stroke="#F2A23A" stroke-width="1.2" opacity=".6"/>
+<circle cx="50" cy="50" r="16" fill="#0F1032" stroke="#F2A23A" stroke-width="2"/>
+<text x="50" y="55.5" text-anchor="middle" font-family="Yatra One,Georgia,serif" font-size="16" fill="#F2A23A">786</text>
+<circle cx="50" cy="13" r="3" fill="#FBF4E4"/><circle cx="87" cy="50" r="2.2" fill="#F2A23A"/><circle cx="50" cy="87" r="2.2" fill="#F2A23A"/><circle cx="13" cy="50" r="2.2" fill="#F2A23A"/></symbol></defs></svg>
+
+<header><div class="wrap">
+<a class="brand" href="#top" aria-label="Guru 786 home"><svg><use href="#logo"/></svg><span>Guru 786<small>Kundli and numerology</small></span></a>
+<nav aria-label="Main"><a href="#free">Free numerology</a><a href="#services">Services</a><a href="#how">How it works</a><a href="#faq">Questions</a></nav>
+<a class="btn sm" href="#contact">Book a reading</a></div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+<div>
+<h1>Know your chart. Plan your years.</h1>
+<p>Guru 786 reads your Kundli, numbers and cards in plain language. Get clear answers about marriage, work, money and timing, with a written summary to keep.</p>
+<div class="cta"><a class="btn" href="#contact">Book a reading</a><a class="btn ghost" href="#free">Try free numerology</a></div>
+<div class="chips"><span>Hindi and English</span><span>Private and confidential</span><span>Written summary included</span></div>
+</div>
+<svg class="wheel" viewBox="0 0 400 400" role="img" aria-label="Zodiac wheel around the Guru 786 logo">
+<g class="ring"><circle cx="200" cy="200" r="192" fill="none" stroke="#F2A23A" stroke-width="2"/><circle cx="200" cy="200" r="132" fill="none" stroke="#F2A23A" stroke-width="1.5" opacity=".7"/><g id="spokes" stroke="#F2A23A" opacity=".45"></g><g id="glyphs"></g></g>
+<use href="#logo" x="140" y="140" width="120" height="120"/></svg>
+</div></div>
+
+<section id="free" class="dark"><div class="wrap calc">
+<div><h2>Free numerology check</h2><p class="lead">Enter your date of birth to see your Life Path number, worked out from every digit of your birth date.</p>
+<form id="nf"><div class="dob" data-dob="n" role="group" aria-label="Date of birth"></div><button class="btn" type="submit">Show my number</button></form></div>
+<div class="res" id="nr" role="status"><p>Your number will appear here.</p></div>
+</div></section>
+
+<section id="services"><div class="wrap">
+<h2>Services</h2><p class="lead">Choose a reading, or combine them. Each one comes with a written summary.</p>
+<div class="tabs" role="tablist" aria-label="Service types" id="tabs"></div>
+<div class="grid" id="grid"></div>
+</div></section>
+
+<section id="how" class="dark"><div class="wrap">
+<h2>How it works</h2><p class="lead">Three steps, all online. No visit needed.</p>
+<div class="steps"><div class="step"><h3>Send your details</h3><p>Name, date, exact time and place of birth, and the service you want.</p></div>
+<div class="step"><h3>Your chart is prepared</h3><p>Guru 786 works out your chart and studies it before your reading.</p></div>
+<div class="step"><h3>Get your reading</h3><p>You receive a clear explanation and a written summary you can keep.</p></div></div>
+</div></section>
+
+<section><div class="wrap get">
+<svg class="kchart" viewBox="0 0 400 400" role="img" aria-label="Sample Kundli chart"><g class="l"><rect x="6" y="6" width="388" height="388"/><path d="M6 6L394 394M394 6L6 394M200 6L394 200L200 394L6 200Z"/></g>
+<g><text x="200" y="125">Su</text><text x="52" y="116">Ke</text><text x="100" y="205">Mo</text><text x="100" y="364">Sa</text><text x="300" y="364">Ra</text><text x="300" y="205">Ju</text><text x="348" y="116">Me</text><text x="300" y="68">Ve</text></g></svg>
+<div><h2>What you get</h2><p class="lead">Every reading is explained step by step, so you understand why your chart says what it says.</p>
+<ul><li><b>Your chart, explained</b>Planets, houses and the periods you are living in now.</li>
+<li><b>Straight answers</b>Your question answered first, without fear or pressure.</li>
+<li><b>Practical next steps</b>Good timing and simple remedies where they truly apply.</li>
+<li><b>A written summary</b>Keep it, share it with family, read it again later.</li></ul></div>
+</div></section>
+
+<section id="faq" style="padding-top:0"><div class="wrap">
+<h2>Questions</h2><p class="lead">Short answers to what people ask most.</p>
+<details><summary>I don’t know my birth time. Can I still get a reading?</summary><p>Yes. Numerology, Tarot and “Ask one question” do not need a birth time. For a Kundli, an approximate time still works for many questions, and a birth certificate or family can help you find the exact one.</p></details>
+<details><summary>How do I receive my reading?</summary><p>You send your details through the booking form and talk to Guru 786 on TikTok. The reading comes by call or message, with a written summary.</p></details>
+<details><summary>Is my information private?</summary><p>Your birth details are used only for your reading and are not shared.</p></details>
+<details><summary>Can astrology guarantee what will happen?</summary><p>No. A reading is guidance to help you decide and prepare. It does not replace medical, legal or financial advice.</p></details>
+<details><summary>Can I ask about someone else, like my child or partner?</summary><p>Yes. Send that person’s birth details instead of your own, or both for matching.</p></details>
+</div></section>
+
+<section id="contact" class="dark"><div class="wrap contact">
+<div><h2>Book your reading</h2><p class="lead" style="margin-bottom:16px">Fill in the details. The form copies your message and opens TikTok, where you send it to Guru 786 as a direct message.</p>
+<p style="color:#C9C6E4">The exact birth time helps most for Kundli readings.</p>
+<p style="color:#C9C6E4">Full Kundli reading: 110 CAD. Pay securely with PayPal, then send your details on TikTok.</p>
+<div class="cta"><a class="btn" href="https://www.paypal.com/ncp/payment/554TTQYKJKWPW" target="_blank" rel="noopener">Pay 110 CAD with PayPal</a><a class="btn ghost" id="tt" href="https://www.tiktok.com" target="_blank" rel="noopener">Open Guru 786 on TikTok</a></div></div>
+<form class="book" id="f"><label style="color:var(--text)">Full name<input id="n" required autocomplete="name"></label>
+<div class="fld" role="group" aria-labelledby="dl" style="color:var(--text)"><span id="dl">Date of birth</span><div class="dob" data-dob="d"></div></div>
+<div class="fld" role="group" aria-labelledby="tl" style="color:var(--text)"><span id="tl">Time of birth (optional)</span><div class="tob" data-tob="t"></div></div>
+<label style="color:var(--text)">Place of birth<span class="ac"><input id="p" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="acl" placeholder="Start typing a city, for example Jaipur"><ul id="acl" role="listbox" hidden></ul></span></label>
+<label style="color:var(--text)">Service<select id="s"></select></label>
+<button class="btn" type="submit">Copy details and open TikTok</button>
+<textarea id="out" rows="6" readonly hidden aria-label="Your message"></textarea><p class="note" id="msg" role="status"></p></form>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span>© Guru 786. For guidance only.</span><a href="#top">Back to top</a></div></footer>
+
+<script>
+// Replace with your TikTok username, without the @ sign.
+var TIKTOK="user45_363324152718369";
+var PAY="https://www.paypal.com/ncp/payment/554TTQYKJKWPW";
+document.getElementById("tt").href="https://www.tiktok.com/@"+TIKTOK;
+var S=[
+["Kundli","Full Kundli reading","Your complete birth chart: planets, houses, strengths and the dasha periods you are in now.","M3 3H29V29H3ZM3 3L29 29M29 3L3 29M16 3L29 16L16 29L3 16Z",110],
+["Kundli","Kundli matching","Guna Milan and Manglik check for two charts, with an honest view of fit and care points.","M4 16a8 8 0 1 0 16 0a8 8 0 1 0 -16 0M12 16a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"],
+["Kundli","Marriage timing","The periods that support marriage and what to expect from a partner.","M16 28C6 20 4 13 9 9C12 6.5 15 8 16 11C17 8 20 6.5 23 9C28 13 26 20 16 28Z"],
+["Kundli","Career and money","Fields that suit your chart and the years that favour a change, a business or an investment.","M4 26L12 16L18 21L28 7M21 7H28V14"],
+["Kundli","Dosh check","Manglik, Kaal Sarp and Pitra dosh checked, with a clear answer on whether it really applies.","M16 3L27 7V16C27 22 22 26 16 29C10 26 5 22 5 16V7Z"],
+["Kundli","Ask one question","No birth time? Get an answer from the chart of the moment you ask (Prashna).","M4 16a12 12 0 1 0 24 0a12 12 0 1 0 -24 0M12 12C12 8 20 8 20 12C20 15 16 15 16 19M16 23V24"],
+["Numerology and Tarot","Numerology","Your birth date and name as core numbers: character, lucky years and lucky dates.","M11 4L9 28M23 4L21 28M5 11H29M3 21H27"],
+["Numerology and Tarot","Name correction","Check a person’s or business name against their numbers, with small spelling changes.","M5 27L6 20L22 4L28 10L12 26ZM18 8L24 14"],
+["Numerology and Tarot","Tarot reading","A card spread for one clear question about love, work, money or a decision.","M8 5H24V27H8ZM16 10L18 15L16 20L14 15Z"],
+["Numerology and Tarot","Baby name","Lucky starting letters from the baby’s birth star, plus names that suit the numerology.","M22 5A12 12 0 1 0 27 22A10 10 0 0 1 22 5Z"],
+["Timing and remedies","Muhurat","Good dates and times for a wedding, a new home, a business opening or a journey.","M4 16a12 12 0 1 0 24 0a12 12 0 1 0 -24 0M16 8V16L21 19"],
+["Timing and remedies","Remedies","Practical remedies for a difficult planet: mantra, charity, fasting and gemstone advice.","M16 3L19 12H29L21 18L24 28L16 22L8 28L11 18L3 12H13Z"],
+["Timing and remedies","Vastu","Room by room advice for a home, shop or office: entrance, kitchen, bedroom, desk.","M3 15L16 4L29 15M7 13V28H25V13M13 28V19H19V28"]];
+var cats=["All"].concat(S.map(function(x){return x[0]}).filter(function(c,i,a){return a.indexOf(c)===i}));
+var tabs=document.getElementById("tabs"),grid=document.getElementById("grid"),sel=document.getElementById("s");
+function show(c){
+  grid.innerHTML="";
+  S.forEach(function(x){ if(c!=="All"&&x[0]!==c)return;
+    var d=document.createElement("div");d.className="svc";
+    d.innerHTML='<svg viewBox="0 0 32 32" aria-hidden="true"><path d="'+x[3]+'"/></svg><h3>'+x[1]+'</h3><p>'+x[2]+'</p>'+(x[4]?'<div class="price">'+x[4]+' CAD</div>':'')+'<a href="#contact" data-s="'+x[1]+'">Book this reading</a>'+(x[4]?'<a class="pay" href="'+PAY+'" target="_blank" rel="noopener">Pay with PayPal</a>':'');
+    grid.appendChild(d);});
+  [].forEach.call(tabs.children,function(b){b.setAttribute("aria-selected",b.textContent===c)});
+}
+cats.forEach(function(c){var b=document.createElement("button");b.className="tab";b.type="button";b.setAttribute("role","tab");b.textContent=c;b.onclick=function(){show(c)};tabs.appendChild(b)});
+S.forEach(function(x){var o=document.createElement("option");o.textContent=x[1];sel.appendChild(o)});
+grid.addEventListener("click",function(e){var a=e.target.closest("a[data-s]");if(a)sel.value=a.getAttribute("data-s")});
+show("All");
+// zodiac wheel
+var gl="♈♉♊♋♌♍♎♏♐♑♒♓",sp="",gs="";
+for(var i=0;i<12;i++){var a=i*Math.PI/6,b=a+Math.PI/12;
+ sp+='<line x1="'+(200+132*Math.cos(a))+'" y1="'+(200+132*Math.sin(a))+'" x2="'+(200+192*Math.cos(a))+'" y2="'+(200+192*Math.sin(a))+'"/>';
+ gs+='<text class="g" x="'+(200+162*Math.cos(b))+'" y="'+(200+162*Math.sin(b))+'">'+gl[i]+"\uFE0E</text>";}
+document.getElementById("spokes").innerHTML=sp;document.getElementById("glyphs").innerHTML=gs;
+// numerology
+var M={1:"The leader. Independent, determined, happiest when starting something of your own.",2:"The peacemaker. Sensitive, patient and strong in partnerships.",3:"The communicator. Creative, expressive and good at bringing people together.",4:"The builder. Disciplined, practical and loyal; you make things last.",5:"The explorer. Curious, quick and in need of change and freedom.",6:"The carer. Responsible, warm and devoted to family and home.",7:"The seeker. Thoughtful, private and drawn to deeper questions.",8:"The achiever. Ambitious and strong with money, work and responsibility.",9:"The giver. Generous, idealistic and driven to help others.",11:"Master number 11. Intuitive and inspiring, with a strong inner sense.",22:"Master number 22. A practical visionary who can build something large.",33:"Master number 33. A natural teacher and healer, devoted to service."};
+document.getElementById("nf").addEventListener("submit",function(e){e.preventDefault();
+ var dt=dobParts("n");if(!dt){document.getElementById("nr").innerHTML='<p>Please choose the day, month and year of birth.</p>';return}var v=String(dt.y)+dt.m+dt.d,s=0;
+ for(var i=0;i<v.length;i++)s+=+v[i];
+ while(s>9&&s!==11&&s!==22&&s!==33){s=String(s).split("").reduce(function(a,c){return a+ +c},0)}
+ document.getElementById("nr").innerHTML='<div class="n">'+s+'</div><p><b>Your Life Path number.</b> '+M[s]+'</p><p><a href="#contact" style="color:var(--saffron)">Book a full numerology reading</a></p>';});
+// place suggestions
+var C="Noida, India|Gurugram, India|Greater Noida, India|Jamshedpur, India|Bokaro, India|Asansol, India|Durgapur, India|Siliguri, India|Cuttack, India|Rourkela, India|Sambalpur, India|Berhampur, India|Gaya, India|Muzaffarpur, India|Bhagalpur, India|Darbhanga, India|Purnia, India|Saharanpur, India|Firozabad, India|Jhansi, India|Ayodhya, India|Mangaluru, India|Belagavi, India|Kalaburagi, India|Davanagere, India|Ballari, India|Shivamogga, India|Tumakuru, India|Udupi, India|Vellore, India|Erode, India|Tirunelveli, India|Thoothukudi, India|Thanjavur, India|Dindigul, India|Nellore, India|Guntur, India|Kurnool, India|Tirupati, India|Kakinada, India|Rajahmundry, India|Karimnagar, India|Nizamabad, India|Khammam, India|Thrissur, India|Kollam, India|Kannur, India|Palakkad, India|Alappuzha, India|Kottayam, India|Bhilai, India|Bilaspur, India|Korba, India|Satna, India|Rewa, India|Sagar, India|Ratlam, India|Dewas, India|Alwar, India|Bhilwara, India|Sikar, India|Sri Ganganagar, India|Pali, India|Tonk, India|Bharatpur, India|Jamnagar, India|Bhavnagar, India|Junagadh, India|Gandhinagar, India|Anand, India|Bhuj, India|Kolhapur, India|Sangli, India|Satara, India|Latur, India|Nanded, India|Akola, India|Amravati, India|Jalgaon, India|Dhule, India|Ahmednagar, India|Karnal, India|Panipat, India|Rohtak, India|Hisar, India|Ambala, India|Sonipat, India|Panchkula, India|Yamunanagar, India|Patiala, India|Bathinda, India|Mohali, India|Pathankot, India|Hoshiarpur, India|Haldwani, India|Roorkee, India|Rishikesh, India|Solan, India|Manali, India|Imphal, India|Shillong, India|Agartala, India|Aizawl, India|Kohima, India|Itanagar, India|Gangtok, India|Dibrugarh, India|Silchar, India|Jorhat, India|Tezpur, India|Leh, India|Port Blair, India|Daman, India|Silvassa, India|Mumbai, India|Delhi, India|New Delhi, India|Bengaluru, India|Hyderabad, India|Ahmedabad, India|Chennai, India|Kolkata, India|Surat, India|Pune, India|Jaipur, India|Lucknow, India|Kanpur, India|Nagpur, India|Indore, India|Thane, India|Bhopal, India|Visakhapatnam, India|Patna, India|Vadodara, India|Ghaziabad, India|Ludhiana, India|Agra, India|Nashik, India|Faridabad, India|Meerut, India|Rajkot, India|Varanasi, India|Srinagar, India|Aurangabad, India|Dhanbad, India|Amritsar, India|Navi Mumbai, India|Prayagraj, India|Ranchi, India|Howrah, India|Coimbatore, India|Jabalpur, India|Gwalior, India|Vijayawada, India|Jodhpur, India|Madurai, India|Raipur, India|Kota, India|Chandigarh, India|Guwahati, India|Solapur, India|Hubballi, India|Mysuru, India|Tiruchirappalli, India|Bareilly, India|Aligarh, India|Moradabad, India|Jalandhar, India|Bhubaneswar, India|Salem, India|Warangal, India|Thiruvananthapuram, India|Kochi, India|Kozhikode, India|Dehradun, India|Haridwar, India|Udaipur, India|Ajmer, India|Bikaner, India|Jammu, India|Shimla, India|Gorakhpur, India|Mathura, India|Ujjain, India|Surat, India|Panaji, India|Puducherry, India|Karachi, Pakistan|Lahore, Pakistan|Islamabad, Pakistan|Rawalpindi, Pakistan|Faisalabad, Pakistan|Multan, Pakistan|Peshawar, Pakistan|Quetta, Pakistan|Hyderabad, Pakistan|Dhaka, Bangladesh|Chittagong, Bangladesh|Sylhet, Bangladesh|Kathmandu, Nepal|Pokhara, Nepal|Colombo, Sri Lanka|Kandy, Sri Lanka|Dubai, UAE|Abu Dhabi, UAE|Sharjah, UAE|Riyadh, Saudi Arabia|Jeddah, Saudi Arabia|Doha, Qatar|Kuwait City, Kuwait|Muscat, Oman|Manama, Bahrain|London, UK|Birmingham, UK|Manchester, UK|Leicester, UK|Bradford, UK|Glasgow, UK|Leeds, UK|Berlin, Germany|Hamburg, Germany|Munich, Germany|Cologne, Germany|Frankfurt, Germany|Stuttgart, Germany|Düsseldorf, Germany|Dortmund, Germany|Essen, Germany|Remscheid, Germany|Wuppertal, Germany|Paris, France|Amsterdam, Netherlands|Rome, Italy|Madrid, Spain|Istanbul, Turkey|New York, USA|Los Angeles, USA|Chicago, USA|Houston, USA|Dallas, USA|San Francisco, USA|San Jose, USA|Seattle, USA|Atlanta, USA|Boston, USA|Washington DC, USA|Edison, USA|Toronto, Canada|Brampton, Canada|Vancouver, Canada|Calgary, Canada|Montreal, Canada|Sydney, Australia|Melbourne, Australia|Perth, Australia|Brisbane, Australia|Auckland, New Zealand|Singapore, Singapore|Kuala Lumpur, Malaysia|Bangkok, Thailand|Hong Kong, China|Johannesburg, South Africa|Durban, South Africa|Cape Town, South Africa|Nairobi, Kenya|Mombasa, Kenya|Port Louis, Mauritius|Suva, Fiji|Port of Spain, Trinidad and Tobago|Georgetown, Guyana|Paramaribo, Suriname".split("|");
+var P=document.getElementById("p"),L=document.getElementById("acl"),ai=-1,cur=[],PIN='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21C7 15 5 12 5 9a7 7 0 0 1 14 0c0 3-2 6-7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg>';
+function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;")}
+function norm(s){return s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase()}
+function shut(){L.hidden=true;P.setAttribute("aria-expanded","false");ai=-1}
+function pick(i){P.value=cur[i];shut()}
+function mark(){[].forEach.call(L.children,function(li,i){li.setAttribute("aria-selected",i===ai)})}
+function hl(c,q){var n=norm(c),k=n.indexOf(q);if(n.length!==c.length||k<0)return esc(c);return esc(c.slice(0,k))+"<b>"+esc(c.slice(k,k+q.length))+"</b>"+esc(c.slice(k+q.length))}
+function suggest(){
+ var raw=P.value.trim(),q=norm(raw);if(q.length<2){shut();return}
+ var a=[],b=[];C.forEach(function(c,i){if(C.indexOf(c)!==i)return;var k=norm(c).indexOf(q);if(k===0)a.push(c);else if(k>0)b.push(c)});
+ var m=a.concat(b).slice(0,7);cur=m.concat([raw]);
+ L.innerHTML=m.map(function(c,i){return '<li role="option" data-i="'+i+'">'+PIN+'<span>'+hl(c,q)+'</span></li>'}).join("")+'<li role="option" data-i="'+m.length+'">'+PIN+'<span>Use “'+esc(raw)+'” as typed</span></li>';
+ L.hidden=false;P.setAttribute("aria-expanded","true");ai=-1}
+P.addEventListener("input",suggest);P.addEventListener("focus",suggest);P.addEventListener("blur",shut);
+P.addEventListener("keydown",function(e){var n=L.children.length;if(L.hidden||!n)return;
+ if(e.key==="ArrowDown"){e.preventDefault();ai=(ai+1)%n;mark()}else if(e.key==="ArrowUp"){e.preventDefault();ai=(ai-1+n)%n;mark()}
+ else if(e.key==="Enter"&&ai>=0){e.preventDefault();pick(ai)}else if(e.key==="Escape"){shut()}});
+L.addEventListener("mousedown",function(e){e.preventDefault();var li=e.target.closest("li");if(li)pick(+li.getAttribute("data-i"))});
+// date and time pickers
+var MO="January February March April May June July August September October November December".split(" "),Y=new Date().getFullYear();
+function rng(a,b,pad){var r=[],st=a<=b?1:-1;for(var i=a;i!==b+st;i+=st){var l=pad&&i<10?"0"+i:String(i);r.push([l,l])}return r}
+function mk(id,label,items){var s=document.createElement("select");s.id=id;s.setAttribute("aria-label",label);s.innerHTML='<option value="">'+label+'</option>'+items.map(function(x){return'<option value="'+x[0]+'">'+x[1]+'</option>'}).join("");return s}
+[].forEach.call(document.querySelectorAll("[data-dob]"),function(el){var p=el.getAttribute("data-dob");
+ el.appendChild(mk(p+"d","Day",rng(1,31)));el.appendChild(mk(p+"m","Month",MO.map(function(m,i){return[i+1,m]})));el.appendChild(mk(p+"y","Year",rng(Y,1920)))});
+[].forEach.call(document.querySelectorAll("[data-tob]"),function(el){var p=el.getAttribute("data-tob");
+ el.appendChild(mk(p+"h","Hour",rng(1,12)));el.appendChild(mk(p+"n","Minute",rng(0,59,1)));el.appendChild(mk(p+"p","AM or PM",[["AM","AM"],["PM","PM"]]))});
+function g(id){return document.getElementById(id).value}
+function dobParts(p){var d=+g(p+"d"),m=+g(p+"m"),y=+g(p+"y");if(!d||!m||!y)return null;var t=new Date(y,m-1,d);if(t.getMonth()!==m-1||t.getDate()!==d)return null;return{d:d,m:m,y:y}}
+function dobText(p){var x=dobParts(p);return x?x.d+" "+MO[x.m-1]+" "+x.y:""}
+function tobText(){var h=g("th");return h?h+":"+(g("tn")||"00")+" "+g("tp"):"not known"}
+// booking
+document.getElementById("f").addEventListener("submit",function(e){e.preventDefault();
+ var v=function(id){return document.getElementById(id).value.trim()};
+ var text="Namaste Guru 786, I would like a reading.\nService: "+v("s")+"\nName: "+v("n")+"\nDate of birth: "+dobText("d")+"\nTime of birth: "+tobText()+"\nPlace of birth: "+(v("p")||"not given");
+ var out=document.getElementById("out"),msg=document.getElementById("msg");if(!dobText("d")){msg.textContent="Please choose a valid day, month and year of birth.";return}if(g("th")&&!g("tp")){msg.textContent="Please choose AM or PM for the birth time.";return}out.value=text;out.hidden=false;
+ window.open("https://www.tiktok.com/@"+TIKTOK,"_blank","noopener");
+ var ok=function(){msg.textContent="Your details are copied. Paste them in a direct message to Guru 786 on TikTok."};
+ var no=function(){msg.textContent="Copy the message above and send it to Guru 786 on TikTok.";out.select()};
+ try{navigator.clipboard.writeText(text).then(ok,no)}catch(x){no()}});
+</script>
+</body>
+</html>
